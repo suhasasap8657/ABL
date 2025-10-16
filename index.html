@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditi's Bucket List - Guitar Learning Journey</title>
+    <meta name="description" content="A beautiful 24-week guitar learning roadmap with essential products and tools for aspiring guitarists.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="logo-container">
+                <img src="logo.png" alt="Aditi's Bucket List Logo" class="logo-image" />
+                <div class="logo-glow"></div>
+            </div>
+            <p class="loading-text">Tuning your guitar... • loading roadmap</p>
+        </div>
+        <div class="petals-container" id="loading-petals"></div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content" class="main-content hidden">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-container">
+                <div class="header-logo">
+                    <img src="logo.png" alt="Aditi's Bucket List Logo" class="logo-small-image" />
+                    <span class="logo-text">Aditi's Bucket List</span>
+                </div>
+                <nav class="nav-tabs">
+                    <button class="nav-tab active" data-section="learn-guitar">Learn Guitar</button>
+                    <button class="nav-tab" data-section="essentials">Essentials</button>
+                    <button class="nav-tab" data-section="tools">Tools & Websites</button>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Floating Petals -->
+        <div class="petals-container" id="main-petals"></div>
+
+        <!-- Sections -->
+        <main class="main-container">
+            <!-- Learn Guitar Section -->
+            <section id="learn-guitar" class="section active">
+                <div class="section-header">
+                    <h1 class="section-title">24-Week Guitar Mastery</h1>
+                    <p class="section-subtitle">Your complete roadmap to guitar excellence</p>
+                </div>
+
+                <div class="roadmap-container">
+                    <!-- Week 1 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W1</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 1 — Setup & Basics</div>
+                                <div class="acc-sub">Posture, tuning, first chords</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Watch Vikrant Bhardwaj — Lessons 1-4 (Guitar parts, holding)</div>
+                            <div class="day"><strong>Day 2:</strong> Learn proper sitting posture and hand positioning</div>
+                            <div class="day"><strong>Day 3:</strong> Practice tuning with GuitarTuna app</div>
+                            <div class="day"><strong>Day 4:</strong> Learn string names (EADGBE)</div>
+                            <div class="day"><strong>Day 5:</strong> Watch Piku Attri — Basic strumming patterns</div>
+                            <div class="day"><strong>Day 6:</strong> Practice holding pick correctly</div>
+                            <div class="day"><strong>Day 7:</strong> Review week & practice finger exercises</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLJnlzWow0oXuva_mPIfxqae5i3SEFmGe-','_blank')">📺 Vikrant Bhardwaj Course</button>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLq5vHGj5HCLxMY0J83eWozNFYuwsH8Bu8','_blank')">📺 Piku Attri Lessons</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 2 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W2</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 2 — First Chords</div>
+                                <div class="acc-sub">Em, Am, G major chords</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn Em chord shape</div>
+                            <div class="day"><strong>Day 2:</strong> Practice Em chord transitions</div>
+                            <div class="day"><strong>Day 3:</strong> Learn Am chord shape</div>
+                            <div class="day"><strong>Day 4:</strong> Switch between Em and Am</div>
+                            <div class="day"><strong>Day 5:</strong> Learn G major chord</div>
+                            <div class="day"><strong>Day 6:</strong> Practice all three chords</div>
+                            <div class="day"><strong>Day 7:</strong> Play simple chord progression Em-Am-G</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLJnlzWow0oXuva_mPIfxqae5i3SEFmGe-','_blank')">📺 Vikrant Bhardwaj Course</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 3 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W3</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 3 — Strumming Patterns</div>
+                                <div class="acc-sub">Basic down-up strumming</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn basic down strumming</div>
+                            <div class="day"><strong>Day 2:</strong> Practice down-up strumming pattern</div>
+                            <div class="day"><strong>Day 3:</strong> Add rhythm to chord changes</div>
+                            <div class="day"><strong>Day 4:</strong> Learn common strumming pattern (DDUUDU)</div>
+                            <div class="day"><strong>Day 5:</strong> Practice with metronome at 60 BPM</div>
+                            <div class="day"><strong>Day 6:</strong> Apply strumming to Em-Am-G progression</div>
+                            <div class="day"><strong>Day 7:</strong> Play along with Easy Hindi Songs playlist</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLq5vHGj5HCLxMY0J83eWozNFYuwsH8Bu8','_blank')">📺 Piku Attri Lessons</button>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLjqI0_sxplX_lFOMdWC_EhfeMNXtAh7Fi','_blank')">🎵 Easy Hindi Songs</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 4 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W4</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 4 — More Chords</div>
+                                <div class="acc-sub">C, D, A major chords</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn C major chord</div>
+                            <div class="day"><strong>Day 2:</strong> Practice C-G-Am progression</div>
+                            <div class="day"><strong>Day 3:</strong> Learn D major chord</div>
+                            <div class="day"><strong>Day 4:</strong> Practice D-A transitions</div>
+                            <div class="day"><strong>Day 5:</strong> Learn A major chord</div>
+                            <div class="day"><strong>Day 6:</strong> Play G-D-Em-C progression</div>
+                            <div class="day"><strong>Day 7:</strong> Review all chords learned so far</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLJnlzWow0oXuva_mPIfxqae5i3SEFmGe-','_blank')">📺 Vikrant Bhardwaj Course</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 5 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W5</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 5 — First Song</div>
+                                <div class="acc-sub">Simple Hindi song practice</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Choose first song from Easy Hindi Songs</div>
+                            <div class="day"><strong>Day 2:</strong> Learn chord progression slowly</div>
+                            <div class="day"><strong>Day 3:</strong> Practice chord changes smoothly</div>
+                            <div class="day"><strong>Day 4:</strong> Add strumming pattern</div>
+                            <div class="day"><strong>Day 5:</strong> Play along with original</div>
+                            <div class="day"><strong>Day 6:</strong> Record yourself playing</div>
+                            <div class="day"><strong>Day 7:</strong> Perform for family/friends</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLjqI0_sxplX_lFOMdWC_EhfeMNXtAh7Fi','_blank')">🎵 Easy Hindi Songs</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 6 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W6</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 6 — Rhythm Mastery</div>
+                                <div class="acc-sub">Timing and tempo control</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Practice with metronome 80 BPM</div>
+                            <div class="day"><strong>Day 2:</strong> Learn 4/4 time signature</div>
+                            <div class="day"><strong>Day 3:</strong> Practice counting beats while playing</div>
+                            <div class="day"><strong>Day 4:</strong> Increase tempo to 90 BPM</div>
+                            <div class="day"><strong>Day 5:</strong> Learn new strumming variations</div>
+                            <div class="day"><strong>Day 6:</strong> Practice rhythm exercises</div>
+                            <div class="day"><strong>Day 7:</strong> Play songs at different tempos</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLq5vHGj5HCLxMY0J83eWozNFYuwsH8Bu8','_blank')">📺 Piku Attri Lessons</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 7 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W7</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 7 — Barre Chords Intro</div>
+                                <div class="acc-sub">F major and Bm basics</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn F major barre chord</div>
+                            <div class="day"><strong>Day 2:</strong> Build finger strength for barres</div>
+                            <div class="day"><strong>Day 3:</strong> Practice partial barre technique</div>
+                            <div class="day"><strong>Day 4:</strong> Learn Bm barre chord</div>
+                            <div class="day"><strong>Day 5:</strong> Switch between open and barre chords</div>
+                            <div class="day"><strong>Day 6:</strong> Practice barre chord songs</div>
+                            <div class="day"><strong>Day 7:</strong> Review and strengthen technique</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PL6oF5h7T_-hjP5dV07k1jYahuCYJ8l4rM','_blank')">📺 JustinGuitar Course</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 8 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W8</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 8 — Fingerpicking Basics</div>
+                                <div class="acc-sub">Right hand technique</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn PIMA finger notation</div>
+                            <div class="day"><strong>Day 2:</strong> Practice thumb (P) on bass strings</div>
+                            <div class="day"><strong>Day 3:</strong> Add index (I) and middle (M) fingers</div>
+                            <div class="day"><strong>Day 4:</strong> Learn basic fingerpicking pattern</div>
+                            <div class="day"><strong>Day 5:</strong> Apply to C and G chords</div>
+                            <div class="day"><strong>Day 6:</strong> Practice Travis picking pattern</div>
+                            <div class="day"><strong>Day 7:</strong> Play simple fingerstyle song</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLDyJYA3J23u5iQ5wL8htmuE2XU4dnKR1W','_blank')">📺 Dipanshu Joshi Fingerstyle</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 9 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W9</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 9 — Music Theory Basics</div>
+                                <div class="acc-sub">Scales and notes</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn major scale pattern</div>
+                            <div class="day"><strong>Day 2:</strong> Practice C major scale</div>
+                            <div class="day"><strong>Day 3:</strong> Understand whole and half steps</div>
+                            <div class="day"><strong>Day 4:</strong> Learn note positions on fretboard</div>
+                            <div class="day"><strong>Day 5:</strong> Practice G major scale</div>
+                            <div class="day"><strong>Day 6:</strong> Learn chord construction basics</div>
+                            <div class="day"><strong>Day 7:</strong> Apply theory to songs</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PL6oF5h7T_-hjP5dV07k1jYahuCYJ8l4rM','_blank')">📺 JustinGuitar Course</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 10 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W10</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 10 — Song Collection</div>
+                                <div class="acc-sub">Build your repertoire</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn 2nd Hindi song</div>
+                            <div class="day"><strong>Day 2:</strong> Practice smooth transitions</div>
+                            <div class="day"><strong>Day 3:</strong> Learn 3rd song</div>
+                            <div class="day"><strong>Day 4:</strong> Play all songs back-to-back</div>
+                            <div class="day"><strong>Day 5:</strong> Record your progress</div>
+                            <div class="day"><strong>Day 6:</strong> Learn song variations</div>
+                            <div class="day"><strong>Day 7:</strong> Mini performance session</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLjqI0_sxplX_lFOMdWC_EhfeMNXtAh7Fi','_blank')">🎵 Easy Hindi Songs</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 11 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W11</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 11 — Advanced Strumming</div>
+                                <div class="acc-sub">Palm muting and dynamics</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn palm muting technique</div>
+                            <div class="day"><strong>Day 2:</strong> Practice muted vs open strums</div>
+                            <div class="day"><strong>Day 3:</strong> Add dynamics (loud/soft)</div>
+                            <div class="day"><strong>Day 4:</strong> Learn syncopated rhythms</div>
+                            <div class="day"><strong>Day 5:</strong> Practice accent patterns</div>
+                            <div class="day"><strong>Day 6:</strong> Apply to songs</div>
+                            <div class="day"><strong>Day 7:</strong> Create your own patterns</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLq5vHGj5HCLxMY0J83eWozNFYuwsH8Bu8','_blank')">📺 Piku Attri Lessons</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 12 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W12</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 12 — Capo Magic</div>
+                                <div class="acc-sub">Transpose and simplify</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn how capo works</div>
+                            <div class="day"><strong>Day 2:</strong> Practice songs with capo on 2nd fret</div>
+                            <div class="day"><strong>Day 3:</strong> Transpose difficult songs</div>
+                            <div class="day"><strong>Day 4:</strong> Match vocal range with capo</div>
+                            <div class="day"><strong>Day 5:</strong> Learn capo positions for keys</div>
+                            <div class="day"><strong>Day 6:</strong> Play songs in different positions</div>
+                            <div class="day"><strong>Day 7:</strong> Experiment with capo placements</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLJnlzWow0oXuva_mPIfxqae5i3SEFmGe-','_blank')">📺 Vikrant Bhardwaj Course</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 13 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W13</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 13 — Fingerstyle Patterns</div>
+                                <div class="acc-sub">Advanced picking techniques</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn arpeggio patterns</div>
+                            <div class="day"><strong>Day 2:</strong> Practice alternating bass</div>
+                            <div class="day"><strong>Day 3:</strong> Learn pinch technique</div>
+                            <div class="day"><strong>Day 4:</strong> Combine patterns</div>
+                            <div class="day"><strong>Day 5:</strong> Practice classical fingerstyle piece</div>
+                            <div class="day"><strong>Day 6:</strong> Learn fingerstyle song arrangement</div>
+                            <div class="day"><strong>Day 7:</strong> Polish fingerstyle technique</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLDyJYA3J23u5iQ5wL8htmuE2XU4dnKR1W','_blank')">📺 Dipanshu Joshi Fingerstyle</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 14 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W14</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 14 — Ear Training</div>
+                                <div class="acc-sub">Play by ear basics</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Identify major vs minor by ear</div>
+                            <div class="day"><strong>Day 2:</strong> Practice interval recognition</div>
+                            <div class="day"><strong>Day 3:</strong> Find melodies by ear</div>
+                            <div class="day"><strong>Day 4:</strong> Learn chord progressions by ear</div>
+                            <div class="day"><strong>Day 5:</strong> Transcribe simple song</div>
+                            <div class="day"><strong>Day 6:</strong> Practice with apps (Chordify)</div>
+                            <div class="day"><strong>Day 7:</strong> Play along with any song</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PL6oF5h7T_-hjP5dV07k1jYahuCYJ8l4rM','_blank')">📺 JustinGuitar Course</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 15 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W15</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 15 — Power Chords</div>
+                                <div class="acc-sub">Rock and pop basics</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn power chord shapes</div>
+                            <div class="day"><strong>Day 2:</strong> Practice power chord movement</div>
+                            <div class="day"><strong>Day 3:</strong> Palm mute with power chords</div>
+                            <div class="day"><strong>Day 4:</strong> Learn simple rock riff</div>
+                            <div class="day"><strong>Day 5:</strong> Practice power chord songs</div>
+                            <div class="day"><strong>Day 6:</strong> Add distortion techniques</div>
+                            <div class="day"><strong>Day 7:</strong> Create your own riff</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLq5vHGj5HCLxMY0J83eWozNFYuwsH8Bu8','_blank')">📺 Piku Attri Lessons</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 16 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W16</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 16 — Chord Extensions</div>
+                                <div class="acc-sub">7th, sus, and add chords</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn dominant 7th chords</div>
+                            <div class="day"><strong>Day 2:</strong> Practice major 7th chords</div>
+                            <div class="day"><strong>Day 3:</strong> Learn minor 7th chords</div>
+                            <div class="day"><strong>Day 4:</strong> Practice sus2 and sus4 chords</div>
+                            <div class="day"><strong>Day 5:</strong> Learn add9 chords</div>
+                            <div class="day"><strong>Day 6:</strong> Apply to jazz/soul progressions</div>
+                            <div class="day"><strong>Day 7:</strong> Create colorful chord progressions</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PL6oF5h7T_-hjP5dV07k1jYahuCYJ8l4rM','_blank')">📺 JustinGuitar Course</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 17 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W17</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 17 — Improvisation Basics</div>
+                                <div class="acc-sub">Solo and lead guitar</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn pentatonic scale shape 1</div>
+                            <div class="day"><strong>Day 2:</strong> Practice scale up and down</div>
+                            <div class="day"><strong>Day 3:</strong> Create simple melodies</div>
+                            <div class="day"><strong>Day 4:</strong> Learn bending technique</div>
+                            <div class="day"><strong>Day 5:</strong> Practice vibrato</div>
+                            <div class="day"><strong>Day 6:</strong> Improvise over backing track</div>
+                            <div class="day"><strong>Day 7:</strong> Record your first solo</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLJnlzWow0oXuva_mPIfxqae5i3SEFmGe-','_blank')">📺 Vikrant Bhardwaj Course</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 18 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W18</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 18 — Rhythm Variations</div>
+                                <div class="acc-sub">Reggae, funk, and more</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn reggae strumming pattern</div>
+                            <div class="day"><strong>Day 2:</strong> Practice upbeat accents</div>
+                            <div class="day"><strong>Day 3:</strong> Learn funk rhythm guitar</div>
+                            <div class="day"><strong>Day 4:</strong> Practice muted 16th notes</div>
+                            <div class="day"><strong>Day 5:</strong> Learn country strumming</div>
+                            <div class="day"><strong>Day 6:</strong> Practice boom-chick pattern</div>
+                            <div class="day"><strong>Day 7:</strong> Mix different styles</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLq5vHGj5HCLxMY0J83eWozNFYuwsH8Bu8','_blank')">📺 Piku Attri Lessons</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 19 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W19</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 19 — Song Arrangement</div>
+                                <div class="acc-sub">Create full arrangements</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Analyze song structure (verse/chorus)</div>
+                            <div class="day"><strong>Day 2:</strong> Arrange intro and outro</div>
+                            <div class="day"><strong>Day 3:</strong> Add fills and transitions</div>
+                            <div class="day"><strong>Day 4:</strong> Create instrumental breaks</div>
+                            <div class="day"><strong>Day 5:</strong> Layer rhythms and melodies</div>
+                            <div class="day"><strong>Day 6:</strong> Record multitrack arrangement</div>
+                            <div class="day"><strong>Day 7:</strong> Polish complete arrangement</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLDyJYA3J23u5iQ5wL8htmuE2XU4dnKR1W','_blank')">📺 Dipanshu Joshi Fingerstyle</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 20 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W20</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 20 — Advanced Techniques</div>
+                                <div class="acc-sub">Harmonics and tapping</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn natural harmonics</div>
+                            <div class="day"><strong>Day 2:</strong> Practice harmonic positions</div>
+                            <div class="day"><strong>Day 3:</strong> Learn artificial harmonics</div>
+                            <div class="day"><strong>Day 4:</strong> Basic tapping technique</div>
+                            <div class="day"><strong>Day 5:</strong> Two-hand tapping exercises</div>
+                            <div class="day"><strong>Day 6:</strong> Combine techniques in songs</div>
+                            <div class="day"><strong>Day 7:</strong> Creative experimentation</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PL6oF5h7T_-hjP5dV07k1jYahuCYJ8l4rM','_blank')">📺 JustinGuitar Course</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 21 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W21</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 21 — Recording Skills</div>
+                                <div class="acc-sub">Home studio basics</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn basic recording setup</div>
+                            <div class="day"><strong>Day 2:</strong> Practice with BandLab app</div>
+                            <div class="day"><strong>Day 3:</strong> Learn microphone techniques</div>
+                            <div class="day"><strong>Day 4:</strong> Record rhythm track</div>
+                            <div class="day"><strong>Day 5:</strong> Add lead guitar overdubs</div>
+                            <div class="day"><strong>Day 6:</strong> Basic mixing with Audacity</div>
+                            <div class="day"><strong>Day 7:</strong> Export and share your recording</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLJnlzWow0oXuva_mPIfxqae5i3SEFmGe-','_blank')">📺 Vikrant Bhardwaj Course</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 22 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W22</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 22 — Performance Prep</div>
+                                <div class="acc-sub">Stage confidence</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Choose performance setlist</div>
+                            <div class="day"><strong>Day 2:</strong> Practice transitions between songs</div>
+                            <div class="day"><strong>Day 3:</strong> Work on stage presence</div>
+                            <div class="day"><strong>Day 4:</strong> Handle mistakes gracefully</div>
+                            <div class="day"><strong>Day 5:</strong> Practice with distractions</div>
+                            <div class="day"><strong>Day 6:</strong> Record live performance</div>
+                            <div class="day"><strong>Day 7:</strong> Mini concert for friends</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLjqI0_sxplX_lFOMdWC_EhfeMNXtAh7Fi','_blank')">🎵 Easy Hindi Songs</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 23 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W23</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 23 — Songwriting Basics</div>
+                                <div class="acc-sub">Create original music</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Learn song structure basics</div>
+                            <div class="day"><strong>Day 2:</strong> Create chord progression</div>
+                            <div class="day"><strong>Day 3:</strong> Write melody over chords</div>
+                            <div class="day"><strong>Day 4:</strong> Add lyrics and theme</div>
+                            <div class="day"><strong>Day 5:</strong> Refine and arrange</div>
+                            <div class="day"><strong>Day 6:</strong> Record demo</div>
+                            <div class="day"><strong>Day 7:</strong> Share your original song</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PL6oF5h7T_-hjP5dV07k1jYahuCYJ8l4rM','_blank')">📺 JustinGuitar Course</button>
+                        </div>
+                    </div>
+
+                    <!-- Week 24 -->
+                    <div class="accordion-item">
+                        <div class="acc-head" tabindex="0">
+                            <div class="week-badge">W24</div>
+                            <div class="acc-content">
+                                <div class="acc-title">Week 24 — Journey Complete</div>
+                                <div class="acc-sub">Celebration & next steps</div>
+                            </div>
+                            <div class="acc-icon">▼</div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="day"><strong>Day 1:</strong> Review all techniques learned</div>
+                            <div class="day"><strong>Day 2:</strong> Play through entire repertoire</div>
+                            <div class="day"><strong>Day 3:</strong> Record progress video</div>
+                            <div class="day"><strong>Day 4:</strong> Set future goals</div>
+                            <div class="day"><strong>Day 5:</strong> Explore new genres</div>
+                            <div class="day"><strong>Day 6:</strong> Join online guitar community</div>
+                            <div class="day"><strong>Day 7:</strong> Celebrate your achievement! 🎉</div>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLJnlzWow0oXuva_mPIfxqae5i3SEFmGe-','_blank')">📺 Vikrant Bhardwaj Course</button>
+                            <button class="playlist-btn" onclick="window.open('https://www.youtube.com/playlist?list=PLjqI0_sxplX_lFOMdWC_EhfeMNXtAh7Fi','_blank')">🎵 Easy Hindi Songs</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Essentials Section -->
+            <section id="essentials" class="section">
+                <div class="section-header">
+                    <h1 class="section-title">Essential Gear</h1>
+                    <p class="section-subtitle">Everything you need to start your journey</p>
+                </div>
+
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-header">
+                            <h3>Acoustic Guitar</h3>
+                            <span class="product-badge">Choose One</span>
+                        </div>
+                        <p class="product-desc">Your main instrument - pick one that feels right</p>
+                        <div class="product-options">
+                            <a href="https://www.amazon.in/Kadence-Acoustic-Rosewood-Freatboard-Specially/dp/B0CVB9GJD9/ref=sr_1_1_sspa?crid=23HRX6MT9JC9B" target="_blank" class="product-btn">
+                                <span>Option 1: Kadence</span>
+                                <span class="btn-arrow">→</span>
+                            </a>
+                            <a href="https://www.amazon.in/Yamaha-F310-6-Strings-Acoustic-Natural/dp/B000RVYW7E/ref=sr_1_27?crid=23HRX6MT9JC9B" target="_blank" class="product-btn">
+                                <span>Option 2: Yamaha F310</span>
+                                <span class="btn-arrow">→</span>
+                            </a>
+                            <a href="https://www.amazon.in/Fender-Dread-String-Acoustic-Guitar/dp/B07RL6VG3H/ref=sr_1_39?crid=23HRX6MT9JC9B" target="_blank" class="product-btn">
+                                <span>Option 3: Fender</span>
+                                <span class="btn-arrow">→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-header">
+                            <h3>Extra Strings</h3>
+                            <span class="product-badge">Essential</span>
+                        </div>
+                        <p class="product-desc">Bronze acoustic strings for bright tone</p>
+                        <a href="https://www.amazon.in/Yamaha-Acoustic-Guitar-Strings-Bronze/dp/B0DW44TNXC/ref=sr_1_4_sspa?crid=2WVDXK7K1RGZC" target="_blank" class="product-btn">
+                            <span>Buy Yamaha Strings</span>
+                            <span class="btn-arrow">→</span>
+                        </a>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-header">
+                            <h3>Tuner</h3>
+                            <span class="product-badge">Must Have</span>
+                        </div>
+                        <p class="product-desc">Clip-on chromatic tuner (includes picks & strap)</p>
+                        <a href="https://www.amazon.in/DEVICE-URBAN-INFOTECH-Chromatic-Capotastos/dp/B0BGBGDW1W/ref=sr_1_3_sspa?crid=3VRAED18IX12D" target="_blank" class="product-btn">
+                            <span>Buy Tuner Set</span>
+                            <span class="btn-arrow">→</span>
+                        </a>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-header">
+                            <h3>Capo</h3>
+                            <span class="product-badge">Important</span>
+                        </div>
+                        <p class="product-desc">Trigger capo for easy key changes</p>
+                        <a href="https://www.amazon.in/AKD-CAPO-01-Trigger-Electric-Acoustic/dp/B0D9LJRTLT/ref=sr_1_2_sspa?crid=1IIR02G6TXHYQ" target="_blank" class="product-btn">
+                            <span>Buy Capo</span>
+                            <span class="btn-arrow">→</span>
+                        </a>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-header">
+                            <h3>Gig Bag & Stand</h3>
+                            <span class="product-badge">Recommended</span>
+                        </div>
+                        <p class="product-desc">Padded bag for protection and storage</p>
+                        <a href="https://www.amazon.in/Mexa-Acoustic-Guitar-Padded-Inches/dp/B09314VSYR/ref=sr_1_7?crid=FX0ITNZNZ708" target="_blank" class="product-btn">
+                            <span>Buy Gig Bag</span>
+                            <span class="btn-arrow">→</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tools & Websites Section -->
+            <section id="tools" class="section">
+                <div class="section-header">
+                    <h1 class="section-title">Tools & Resources</h1>
+                    <p class="section-subtitle">Essential websites and apps for guitar mastery</p>
+                </div>
+
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <div class="tool-icon">🎸</div>
+                        <h3>JustinGuitar</h3>
+                        <p class="tool-why"><strong>Why:</strong> Comprehensive free guitar lessons</p>
+                        <p class="tool-when"><strong>When:</strong> Daily structured practice</p>
+                        <p class="tool-how"><strong>How:</strong> Follow beginner course step-by-step</p>
+                        <a href="https://www.justinguitar.com" target="_blank" class="tool-btn">Visit JustinGuitar</a>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-icon">🎵</div>
+                        <h3>Chordify</h3>
+                        <p class="tool-why"><strong>Why:</strong> Instantly get chords for any song</p>
+                        <p class="tool-when"><strong>When:</strong> Learning new songs quickly</p>
+                        <p class="tool-how"><strong>How:</strong> Paste YouTube link, get chords</p>
+                        <a href="https://chordify.net" target="_blank" class="tool-btn">Visit Chordify</a>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-icon">📝</div>
+                        <h3>Ultimate Guitar</h3>
+                        <p class="tool-why"><strong>Why:</strong> Largest chord & tab database</p>
+                        <p class="tool-when"><strong>When:</strong> Finding song arrangements</p>
+                        <p class="tool-how"><strong>How:</strong> Search song, download tabs</p>
+                        <a href="https://www.ultimate-guitar.com" target="_blank" class="tool-btn">Visit Ultimate Guitar</a>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-icon">🎙️</div>
+                        <h3>BandLab</h3>
+                        <p class="tool-why"><strong>Why:</strong> Free recording & music creation</p>
+                        <p class="tool-when"><strong>When:</strong> Recording your progress</p>
+                        <p class="tool-how"><strong>How:</strong> Install app, create project, record</p>
+                        <a href="https://www.bandlab.com" target="_blank" class="tool-btn">Visit BandLab</a>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-icon">🔊</div>
+                        <h3>Audacity</h3>
+                        <p class="tool-why"><strong>Why:</strong> Professional audio editing</p>
+                        <p class="tool-when"><strong>When:</strong> Editing recordings</p>
+                        <p class="tool-how"><strong>How:</strong> Download, import audio, edit & export</p>
+                        <a href="https://www.audacityteam.org" target="_blank" class="tool-btn">Visit Audacity</a>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-icon">🎼</div>
+                        <h3>GuitarTuna & Metronome</h3>
+                        <p class="tool-why"><strong>Why:</strong> Perfect tuning & timing practice</p>
+                        <p class="tool-when"><strong>When:</strong> Before every practice session</p>
+                        <p class="tool-how"><strong>How:</strong> Download app, tune & set tempo</p>
+                        <a href="https://yousician.com/guitartuna" target="_blank" class="tool-btn">Get GuitarTuna</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>keep strumming aditi</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
